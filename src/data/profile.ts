@@ -15,7 +15,7 @@ export const profile = {
   avatarPath: "/images/avatar-3d.jpg",
   resumePath: "/resume/Pranav_Sharma_Resume.pdf",
   resumeFileName: "Pranav_Sharma_AI_Engineer_Resume.pdf",
-  siteUrl: "https://pranav-ai-portfolio.vercel.app",
+  siteUrl: "https://pranav-portfolio-sooty.vercel.app",
   availability: "Open to AI/ML internships and entry-level roles",
   focus: [
     "Applied machine learning",
