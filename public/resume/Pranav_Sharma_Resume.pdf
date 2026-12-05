@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 6200 >>
+stream
+0.11 0.44 0.86 RG 1.4 w 52 793 m 543 793 l S
+0.04 0.07 0.12 rg
+BT /F2 21 Tf 1 0 0 1 52 776.00 Tm (PRANAV SHARMA) Tj ET
+0.1 0.32 0.72 rg
+BT /F1 10.5 Tf 1 0 0 1 52 756.00 Tm (AI Engineer  |  Building Intelligent Systems) Tj ET
+0.3 0.35 0.42 rg
+BT /F1 8 Tf 1 0 0 1 52 743.00 Tm (Bengaluru, India  ·  pranav01720@gmail.com  ·  +91 6005170171  ·  github.com/1nc23cd039pranav  ·  linkedin.com/in/pranav-sharma039) Tj ET
+0.82 0.86 0.9 RG 0.6 w 52 734 m 543.28 734 l S
+0.1 0.32 0.72 rg
+BT /F2 8.5 Tf 1 0 0 1 52 725.00 Tm (SUMMARY) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 713.00 Tm (Final-year Computer Science & Engineering \(Data Science\) student building practical ML systems end to end:) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 701.60 Tm (computer-vision pipelines, retrieval-augmented assistants, REST APIs and the interfaces that use them.) Tj ET
+0.82 0.86 0.9 RG 0.6 w 52 695.2 m 543.28 695.2 l S
+0.1 0.32 0.72 rg
+BT /F2 8.5 Tf 1 0 0 1 52 686.20 Tm (EDUCATION) Tj ET
+0.04 0.07 0.12 rg
+BT /F2 9.4 Tf 1 0 0 1 52 674.20 Tm (B.E. Computer Science & Engineering \(Data Science\)) Tj ET
+0.38 0.42 0.48 rg
+BT /F1 8 Tf 1 0 0 1 52 663.80 Tm (Nagarjuna College of Engineering and Technology, Bengaluru  ·  2023  2027 \(expected Sep 2027\)  ·  CGPA 8.00 / 10) Tj ET
+0.82 0.86 0.9 RG 0.6 w 52 657.0000000000001 m 543.28 657.0000000000001 l S
+0.1 0.32 0.72 rg
+BT /F2 8.5 Tf 1 0 0 1 52 648.00 Tm (EXPERIENCE) Tj ET
+0.04 0.07 0.12 rg
+BT /F2 9.4 Tf 1 0 0 1 52 636.00 Tm (Data Analyst  Shopnverse) Tj ET
+0.38 0.42 0.48 rg
+BT /F1 8 Tf 1 0 0 1 52 625.60 Tm (Remote  ·  May 2026  September 2026) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 613.80 Tm ("  Analysed product data across 100+ categories and built dashboards covering 200+ SKUs \(resume-reported\).) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 602.40 Tm ("  Reported conversion and revenue improvements; attribution and measurement method to be confirmed.) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 591.00 Tm ("  Worked with Python, SQL and Power BI for cleaning, metric definition and reporting.) Tj ET
+0.82 0.86 0.9 RG 0.6 w 52 584.6000000000003 m 543.28 584.6000000000003 l S
+0.1 0.32 0.72 rg
+BT /F2 8.5 Tf 1 0 0 1 52 575.60 Tm (PROJECTS) Tj ET
+0.04 0.07 0.12 rg
+BT /F2 9.4 Tf 1 0 0 1 52 563.60 Tm (Smart Pothole Detection & Maintenance Alert System) Tj ET
+0.38 0.42 0.48 rg
+BT /F1 8 Tf 1 0 0 1 52 553.20 Tm (Python · YOLOv8 · Scikit-learn · Flask · SQLite · OpenCV · SMTP) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 541.40 Tm ("  YOLOv8 detector with Low/Medium/High severity classification and a Flask REST API for inference.) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 530.00 Tm ("  SQLite event logging and an SMTP maintenance-alert workflow for triaged repairs.) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 518.60 Tm ("  Reported: 120-image three-class dataset, 100% test accuracy and five-fold CV, <50 ms/frame on CPU.) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 507.20 Tm ("  github.com/1nc23cd039pranav/pothole_detection) Tj ET
+0.04 0.07 0.12 rg
+BT /F2 9.4 Tf 1 0 0 1 52 492.80 Tm (AI-Powered Knowledge Assistant) Tj ET
+0.38 0.42 0.48 rg
+BT /F1 8 Tf 1 0 0 1 52 482.40 Tm (React · Node.js · Express · MongoDB · LangChain · Gemini API · JWT) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 470.60 Tm ("  PDF ingestion, 800-token chunks with 120-token overlap and 768-dimensional embeddings \(reported\).) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 459.20 Tm ("  Vector retrieval and grounded answer generation; JWT auth, document metadata and chat history.) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 447.80 Tm ("  github.com/1nc23cd039pranav/AI-knowledge_assistant) Tj ET
+0.04 0.07 0.12 rg
+BT /F2 9.4 Tf 1 0 0 1 52 433.40 Tm (TraceBloom  Supply Chain Web Application) Tj ET
+0.38 0.42 0.48 rg
+BT /F1 8 Tf 1 0 0 1 52 423.00 Tm (React · JavaScript · Tailwind CSS · Firebase · Vercel · GitHub Actions) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 411.20 Tm ("  Reusable React components on Firebase real-time data, with route-level code splitting.) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 399.80 Tm ("  Automated build-and-deploy workflow on push; responsive operational interface.) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 388.40 Tm ("  github.com/1nc23cd039pranav/demoproject) Tj ET
+0.82 0.86 0.9 RG 0.6 w 52 382.00000000000057 m 543.28 382.00000000000057 l S
+0.1 0.32 0.72 rg
+BT /F2 8.5 Tf 1 0 0 1 52 373.00 Tm (SKILLS) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 361.00 Tm (Languages & Data: Python, C++, JavaScript, Pandas, NumPy, Matplotlib, Seaborn) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 349.60 Tm (AI / ML: Machine Learning, Deep Learning, NLP, Scikit-learn, PyTorch, LangChain, RAG) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 338.20 Tm (Web & APIs: Django, FastAPI, Flask, REST APIs, Node.js / Express, Firebase) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 326.80 Tm (Databases & BI: MySQL, MongoDB, Power BI, Excel, Business Intelligence) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 315.40 Tm (Cloud & DevOps: AWS S3 / EC2 / SageMaker, Docker, CI/CD, Git, GitHub, Vercel) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 304.00 Tm (Tools: Jupyter Notebook, VS Code, Kaggle) Tj ET
+0.82 0.86 0.9 RG 0.6 w 52 297.6000000000007 m 543.28 297.6000000000007 l S
+0.1 0.32 0.72 rg
+BT /F2 8.5 Tf 1 0 0 1 52 288.60 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 276.60 Tm ("  Oracle Cloud Infrastructure 2025 Certified Generative AI Professional) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 265.20 Tm ("  Data Analytics Essentials  Cisco) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 253.80 Tm ("  Co-authored research paper: AI-Powered Finance Tracking System) Tj ET
+0.16 0.2 0.26 rg
+BT /F1 8.6 Tf 1 0 0 1 52 242.40 Tm ("  200+ data structures & algorithms problems on LeetCode \(reported\)) Tj ET
+0.82 0.86 0.9 RG 0.6 w 52 238.0000000000007 m 543.28 238.0000000000007 l S
+0.1 0.32 0.72 rg
+BT /F2 8.5 Tf 1 0 0 1 52 229.00 Tm (NOTES) Tj ET
+0.42 0.45 0.5 rg
+BT /F1 7.4 Tf 1 0 0 1 52 217.00 Tm (Quantified figures above are reported from project and résumé evaluations, not independently audited.) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000006509 00000 n 
+0000006606 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6708
+%%EOF
